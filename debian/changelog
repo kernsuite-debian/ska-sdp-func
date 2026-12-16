@@ -1,3 +1,10 @@
+ska-sdp-func (1.2.2-1kern3) resolute; urgency=medium
+
+  [ Athanaseus Javas Ramaila ]
+  * Build for resolute.
+
+ -- KERN packaging <packaging@kernsuite.info>  Wed, 16 Dec 2026 10:31:20 +0200
+
 ska-sdp-func (1.2.2-1kern2) noble; urgency=medium
 
   [ Athanaseus Javas Ramaila ]
